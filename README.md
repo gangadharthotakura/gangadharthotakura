@@ -10,7 +10,7 @@ Software Engineer | Full Stack Developer | Data Analyst | AI/ML Enthusiast
 </p>
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=gangadharthotakura&label=Profile%20views&color=0e75b6&style=flat" alt="gangadharthotakura" />
+  <img src="https://komarev.com/ghpvc/?username=gangadharthotakura&label=Profile%20views&color=blue&style=for-the-badge" alt="profile views"/>
 </p>
 
 ---
